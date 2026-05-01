@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+requests
+reportlab
+folium
+streamlit-folium
+joblib
+pydeck
